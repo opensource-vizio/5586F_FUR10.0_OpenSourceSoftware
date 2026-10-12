@@ -5,7 +5,7 @@
 |---|---
 |Chipset|5586F
 |Release|FUR10.0
-|FW Versions|86.1000.X.Y
+|FW Versions|862.1000.X.Y
 |Download Link|https://d2mi77xcznxniv.cloudfront.net/index.html?file=5586F_FUR10.0.tar.gz
 
 ## Environment
